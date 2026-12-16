@@ -1,7 +1,7 @@
 # CMSC133-Final-Project-Tora-Kono
 Final Project for CMSC133
 
-This Java File is a simple project where it manages a Soccer Team. However, this code is applicable to other sports teams with a few editing.
+This Java application manages the members of a soccer team, including players, coaching staff, and performance staff. It allows a team manager to add, find, update, and remove members, track player conditions and staff availability, and assign players to staff with matching specialties. Completing a help session improves a player’s condition by one level. The application also displays the team roster and exports it to a text file.
 
 ## Proposal
 
@@ -55,6 +55,10 @@ The biggest challenge was creating the recursive method to check for availabilit
 
 The bugs I found was mainly in the removeMember method. I found these errors when I was double checking the public and release tests that the AI prepared, and I saw that there was an error in that method. Before, it would bug the code when there was a staff assigned to a player, and then when the removeMember method was called, the staff was removed, but also assigned to the player at the same time? Logically that didn't really make sense, so I had to go back and change my code so that the remove method is blocked when a staff is working with a player. Additionally, when a student was working with a staff, and when the remove method was called, the finishHelp method was called so the assignment gets released. However, that means that when i removed a player, it automatically improved their condition if they were assigned to someone. I had to create a separate method called cancelHelp so that it didn't improve the player's condition. 
 
+
+## AI Usage
+
+I used AI to assist me in creating the general flow of this code, such as where to use the required criteria. It helped me write the recursion code for finding and determining the availability of the staff. Finally, I used AI to create the public/release test, as well as the main file along with the test case that includes the expected and actual results. 
 
 
 
