@@ -3,7 +3,11 @@ Final Project for CMSC133
 
 This Java File is a simple project where it manages a Soccer Team. However, this code is applicable to other sports teams with a few editing.
 
-Instructions for running and compiling:
+**Proposal:**
+
+I want to create a database that includes the members of a soccer team. There is going to be a parent class called Members, and child classes that include coaching staff(technical staff), performance centered people, and players. Members' class will have general variables, such as name, and age. Coaching staff would have parameters that specific job title, and ratings. Performance centered people will have a target keyword, which may be nutrition, therapy, etc. players will have their position, condition, and a boolean if they are a regular starter or not. There will be methods that players can have. For example, the seekHelp method can situate a specific player to a specific trainee from a performance centered class. Recursion may be used here so it finds availability. If the coaching staff has too many bad ratings, they can be sacked. If the condition for a player is too low, they have a higher risk of an injury when they play
+
+**Instructions for running and compiling:**
 
 In Eclipse, right-click Main.java and select Run As--> Java Application
 When the roster is exported, it should be saved in the program's working directory. 
@@ -44,7 +48,14 @@ contains the main method
 - **Input validation:** Reject negative ages, invalid specialties, invalid conditions, and coaching ratings outside 0–10.
 
 
-One of the challenges I faced was the removing member method. Before, it would bug the code when there was a staff assigned to a player, and then when the removeMember method was called, the staff was removed, but also assigned to the player at the same time? Logically that didn't really make sense, so I had to go back and change my code so that the remove method is blocked when a staff is working with a player. Additionally, when a student was working with a staff, and when the remove method was called, the finishHelp method was called so the assignment gets released. However, that means that when i removed a player, it automatically improved their condition if they were assigned to someone. I had to create a separate method called cancelHelp so that it didn't improve the player's condition. 
+
+**Challenges:**
+
+The biggest challenge was creating the recursive method to check for availability in the seekHelp method. I was confused on how to tackle this method in general Eventually, AI helped me create that part of the code, but later realized that I needed to use 2 methods instead of one to make the code less confusing. Additionally, I forgot that I could use casting to cast the members into HelpProviders if they were a staff. I think I didn't really see the benefits of interfaces up until this point where it was useful for casting the staff classes so that it was much more easier to iterate. 
+
+**Debugging Summary:**
+
+The bugs I found was mainly in the removeMember method. I found these errors when I was double checking the public and release tests that the AI prepared, and I saw that there was an error in that method. Before, it would bug the code when there was a staff assigned to a player, and then when the removeMember method was called, the staff was removed, but also assigned to the player at the same time? Logically that didn't really make sense, so I had to go back and change my code so that the remove method is blocked when a staff is working with a player. Additionally, when a student was working with a staff, and when the remove method was called, the finishHelp method was called so the assignment gets released. However, that means that when i removed a player, it automatically improved their condition if they were assigned to someone. I had to create a separate method called cancelHelp so that it didn't improve the player's condition. 
 
 
 
