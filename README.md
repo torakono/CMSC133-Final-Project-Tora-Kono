@@ -7,7 +7,7 @@ This Java application manages the members of a soccer team, including players, c
 
 I want to create a database that includes the members of a soccer team. There is going to be a parent class called Members, and child classes that include coaching staff(technical staff), performance centered people, and players. Members' class will have general variables, such as name, and age. Coaching staff would have parameters that specific job title, and ratings. Performance centered people will have a target keyword, which may be nutrition, therapy, etc. players will have their position, condition, and a boolean if they are a regular starter or not. There will be methods that players can have. For example, the seekHelp method can situate a specific player to a specific trainee from a performance centered class. Recursion may be used here so it finds availability. If the coaching staff has too many bad ratings, they can be sacked. If the condition for a player is too low, they have a higher risk of an injury when they play
 
-##Instructions for Running and Compiling
+## Instructions for Running and Compiling
 
 In Eclipse, right-click Main.java and select Run As--> Java Application
 When the roster is exported, it should be saved in the program's working directory. 
